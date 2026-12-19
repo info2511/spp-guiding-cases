@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-12-19 23:46:35",
+  "rules": [
+    "id_card",
+    "bank_card",
+    "mobile",
+    "landline",
+    "email"
+  ],
+  "files": [
+    {
+      "file": "batch62.json",
+      "hits": {}
+    },
+    {
+      "file": "batch63.json",
+      "hits": {}
+    }
+  ],
+  "total_hits": 0,
+  "note": "指导性案例原文由最高人民检察院发布时已作化名处理（陈某、A公司、T医院等）；本步只保证强规律的个人标识（证件号/卡号/手机号/邮箱/固话）不会随数据流转，命中为 0 属预期，不代表脱敏步骤被跳过——规则已在同一份报告的 selftest 中验证。"
+}

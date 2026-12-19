@@ -1,0 +1,22 @@
+{
+  "63": {
+    "batch_no": 63,
+    "title": "第六十三批指导性案例",
+    "url": "https://www.spp.gov.cn/spp/jczdal/202608/t20260805_733868.shtml",
+    "file": "data/raw/batch63.html",
+    "bytes": 102650,
+    "sha256": "62848b6a4215bace30b54a9b094cb241d43125a40a01a7d60e3237be72aa9cae",
+    "page_date": "2026-08-05",
+    "fetched_at": "2026-12-19 23:45:28"
+  },
+  "62": {
+    "batch_no": 62,
+    "title": "第六十二批指导性案例",
+    "url": "https://www.spp.gov.cn/spp/jczdal/202603/t20260303_721548.shtml",
+    "file": "data/raw/batch62.html",
+    "bytes": 95196,
+    "sha256": "d7b8d074e2bf05cf9a864dc2056c1e5f88e1b7ec4f6306be072ca6601575f737",
+    "page_date": "2026-03-03",
+    "fetched_at": "2026-12-19 23:45:31"
+  }
+}

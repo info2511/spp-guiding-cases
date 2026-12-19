@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-19 23:46:35",
+  "batches": [
+    {
+      "batch_no": 62,
+      "batch_title": "第六十二批指导性案例",
+      "cases": 5,
+      "cjk_chars": 15694,
+      "doc_date": "2026-02-26",
+      "page_date": "2026-03-03",
+      "raw_p": 164,
+      "kept_p": 164,
+      "empty_dropped": 0,
+      "shell_nodes_dropped": 25
+    },
+    {
+      "batch_no": 63,
+      "batch_title": "第六十三批指导性案例",
+      "cases": 5,
+      "cjk_chars": 18041,
+      "doc_date": "2026-07-15",
+      "page_date": "2026-08-05",
+      "raw_p": 185,
+      "kept_p": 184,
+      "empty_dropped": 1,
+      "shell_nodes_dropped": 25
+    }
+  ]
+}
